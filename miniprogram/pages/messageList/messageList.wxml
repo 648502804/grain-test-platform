@@ -1,0 +1,17 @@
+<view class="container">
+  <view class="message-list">
+    <view class="message-item" wx:for="{{messages}}" wx:key="id" bindtap="goDetail" data-id="{{item.id}}">
+      <view class="message-icon">
+        <view class="icon-circle">📢</view>
+      </view>
+      <view class="message-content">
+        <text class="message-title">{{item.title}}</text>
+        <text class="message-time">{{item.publishedAt}}</text>
+      </view>
+      <view class="cell-arrow"></view>
+    </view>
+  </view>
+  <view class="empty-state" wx:if="{{messages.length === 0}}">
+    <text>暂无消息</text>
+  </view>
+</view>

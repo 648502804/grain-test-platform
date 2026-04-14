@@ -1,0 +1,37 @@
+<view class="container">
+  <view class="cell-group">
+    <view class="cell">
+      <text class="cell-label">头像</text>
+      <view class="cell-value">
+        <image class="edit-avatar" src="{{userInfo.avatar || '/images/default-avatar.png'}}" mode="aspectFill" bindtap="changeAvatar" />
+        <view class="cell-arrow"></view>
+      </view>
+    </view>
+    <view class="cell">
+      <text class="cell-label">用户昵称</text>
+      <view class="cell-value">
+        <input class="cell-input" value="{{userInfo.nickname}}" bindinput="onNicknameInput" placeholder="请输入用户昵称" />
+        <view class="cell-arrow"></view>
+      </view>
+    </view>
+    <view class="cell">
+      <text class="cell-label">真实姓名</text>
+      <view class="cell-value">
+        <input class="cell-input" value="{{userInfo.realName}}" bindinput="onRealNameInput" placeholder="请输入真实姓名" />
+        <view class="cell-arrow"></view>
+      </view>
+    </view>
+    <view class="cell">
+      <text class="cell-label">所属单位</text>
+      <view class="cell-value">
+        <input class="cell-input" value="{{userInfo.unitName}}" bindinput="onUnitInput" placeholder="请输入所属单位" />
+        <view class="cell-arrow"></view>
+      </view>
+    </view>
+    <view class="cell">
+      <text class="cell-label">账号</text>
+      <view class="cell-value"><text>{{userInfo.phone || '未绑定'}}</text></view>
+    </view>
+  </view>
+  <button class="btn-primary" style="margin-top: 60rpx;" bindtap="handleSave">保存</button>
+</view>

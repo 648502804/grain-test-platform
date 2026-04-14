@@ -1,0 +1,17 @@
+<view class="container">
+  <view class="cell-group">
+    <view class="cell" bindtap="goAbout">
+      <text class="cell-label">关于我们</text>
+      <view class="cell-value"><view class="cell-arrow"></view></view>
+    </view>
+    <view class="cell" bindtap="goFeedback">
+      <text class="cell-label">意见反馈</text>
+      <view class="cell-value"><view class="cell-arrow"></view></view>
+    </view>
+    <view class="cell" bindtap="goAgreement">
+      <text class="cell-label">用户协议</text>
+      <view class="cell-value"><view class="cell-arrow"></view></view>
+    </view>
+  </view>
+  <button class="logout-btn" bindtap="handleLogout">退出登录</button>
+</view>

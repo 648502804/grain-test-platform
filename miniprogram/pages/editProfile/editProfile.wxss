@@ -1,0 +1,2 @@
+.edit-avatar { width: 64rpx; height: 64rpx; border-radius: 32rpx; background: #eee; }
+.cell-input { text-align: right; font-size: 28rpx; color: #333; flex: 1; }

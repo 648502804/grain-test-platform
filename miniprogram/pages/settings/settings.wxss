@@ -1,0 +1,2 @@
+.logout-btn { background: #fff; color: #f44336; border-radius: 16rpx; height: 88rpx; line-height: 88rpx; font-size: 32rpx; margin-top: 60rpx; border: none; }
+.logout-btn::after { border: none; }

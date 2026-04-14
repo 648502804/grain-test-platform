@@ -1,0 +1,17 @@
+<view class="profile-page">
+  <view class="profile-header">
+    <image class="avatar" src="{{userInfo.avatar || '/images/default-avatar.png'}}" mode="aspectFill" />
+    <text class="nickname">{{userInfo.nickname || '用户'}}</text>
+    <text class="phone">{{userInfo.phone || '未绑定手机号'}}</text>
+  </view>
+  <view class="cell-group" style="margin-top: 30rpx;">
+    <view class="cell" bindtap="goEditProfile">
+      <text class="cell-label">个人信息</text>
+      <view class="cell-value"><view class="cell-arrow"></view></view>
+    </view>
+    <view class="cell" bindtap="goSettings">
+      <text class="cell-label">系统设置</text>
+      <view class="cell-value"><view class="cell-arrow"></view></view>
+    </view>
+  </view>
+</view>

@@ -1,0 +1,34 @@
+<view class="container">
+  <view class="form-group">
+    <text class="form-label">用户姓名</text>
+    <input class="form-input" placeholder="请输入用户姓名" value="{{form.userName}}" bindinput="onInput" data-field="userName" />
+  </view>
+  <view class="form-group">
+    <text class="form-label">地址信息</text>
+    <view class="form-cell" bindtap="chooseAddress">
+      <text class="{{form.province ? '' : 'placeholder'}}">{{form.province ? form.province + ' ' + form.city + ' ' + form.district : '选择省市区街道'}}</text>
+      <view class="cell-arrow"></view>
+    </view>
+  </view>
+  <view class="form-group">
+    <text class="form-label">详细地址</text>
+    <input class="form-input" placeholder="请输入详细地址" value="{{form.address}}" bindinput="onInput" data-field="address" />
+  </view>
+  <view class="form-group">
+    <text class="form-label">设备问题描述</text>
+    <textarea class="form-textarea" placeholder="请描述试题问题描述" value="{{form.problemDesc}}" bindinput="onInput" data-field="problemDesc" maxlength="200" />
+    <text class="char-count">{{form.problemDesc.length || 0}}/200</text>
+  </view>
+  <view class="form-group">
+    <text class="form-label">问题截图</text>
+    <text class="form-tip">*最多可上传4张图片，仅支持png、jpg、jpeg格式，单张图片不超过5M</text>
+    <view class="image-list">
+      <image wx:for="{{images}}" wx:key="index" src="{{item}}" class="preview-image" mode="aspectFill" bindtap="previewImage" data-index="{{index}}" />
+      <view class="add-image" bindtap="chooseImage" wx:if="{{images.length < 4}}">
+        <text class="add-icon">+</text>
+        <text class="add-text">继续上传</text>
+      </view>
+    </view>
+  </view>
+  <button class="btn-primary" style="margin-top: 40rpx;" bindtap="handleSubmit">确定提交</button>
+</view>

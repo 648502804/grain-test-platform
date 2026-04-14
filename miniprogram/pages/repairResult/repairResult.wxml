@@ -1,0 +1,6 @@
+<view class="result-page">
+  <view class="result-icon">✓</view>
+  <text class="result-title">设备报修成功</text>
+  <text class="result-desc">设备报修提交成功，平台客服会第一时间与您联系，请您耐心等待</text>
+  <button class="btn-primary" style="margin-top: 60rpx; width: 400rpx;" bindtap="goHome">返回首页</button>
+</view>

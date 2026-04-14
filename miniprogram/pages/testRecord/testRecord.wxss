@@ -1,0 +1,13 @@
+.search-bar { margin-bottom: 20rpx; }
+.search-input { background: #fff; border-radius: 36rpx; padding: 16rpx 30rpx; font-size: 28rpx; }
+.record-list { padding: 0; }
+.record-card { background: #fff; border-radius: 16rpx; padding: 30rpx; margin-bottom: 20rpx; }
+.record-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 20rpx; padding-bottom: 16rpx; border-bottom: 1rpx solid #f0f0f0; }
+.record-code { font-size: 30rpx; font-weight: bold; color: #333; }
+.record-conclusion { font-size: 24rpx; padding: 4rpx 16rpx; border-radius: 20rpx; }
+.record-conclusion.pass { background: #e8f5e9; color: #4caf50; }
+.record-conclusion.fail { background: #ffebee; color: #f44336; }
+.record-row { display: flex; justify-content: space-between; padding: 8rpx 0; }
+.record-label { font-size: 26rpx; color: #999; }
+.record-value { font-size: 26rpx; color: #333; }
+.empty-state { text-align: center; padding: 100rpx 0; color: #999; font-size: 28rpx; }

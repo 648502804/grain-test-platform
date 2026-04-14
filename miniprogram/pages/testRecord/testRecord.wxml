@@ -1,0 +1,34 @@
+<view class="container">
+  <view class="search-bar">
+    <input class="search-input" placeholder="搜索检测记录" value="{{keyword}}" bindinput="onSearchInput" />
+  </view>
+  <view class="record-list">
+    <view class="record-card" wx:for="{{records}}" wx:key="id">
+      <view class="record-header">
+        <text class="record-code">{{item.recordCode}}</text>
+        <view class="record-conclusion {{item.conclusion === '合格' ? 'pass' : 'fail'}}">
+          {{item.conclusion || '待检测'}}
+        </view>
+      </view>
+      <view class="record-row">
+        <text class="record-label">样品名称</text>
+        <text class="record-value">{{item.sampleName}}</text>
+      </view>
+      <view class="record-row">
+        <text class="record-label">检测项目</text>
+        <text class="record-value">{{item.testItem}}</text>
+      </view>
+      <view class="record-row">
+        <text class="record-label">检测结果</text>
+        <text class="record-value">{{item.testResult}} {{item.unit}}</text>
+      </view>
+      <view class="record-row">
+        <text class="record-label">检测时间</text>
+        <text class="record-value">{{item.testTime}}</text>
+      </view>
+    </view>
+  </view>
+  <view class="empty-state" wx:if="{{records.length === 0}}">
+    <text>暂无检测记录</text>
+  </view>
+</view>

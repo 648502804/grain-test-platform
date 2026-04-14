@@ -1,0 +1,12 @@
+.device-list { padding: 0; }
+.device-card { background: #fff; border-radius: 16rpx; padding: 30rpx; margin-bottom: 20rpx; }
+.device-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 16rpx; }
+.device-name { font-size: 32rpx; font-weight: bold; color: #333; }
+.device-status { font-size: 24rpx; padding: 4rpx 16rpx; border-radius: 20rpx; }
+.status-normal { background: #e8f5e9; color: #4caf50; }
+.status-abnormal { background: #ffebee; color: #f44336; }
+.device-info { display: flex; justify-content: space-between; color: #999; font-size: 26rpx; }
+.device-actions { margin-top: 20rpx; display: flex; justify-content: flex-end; }
+.repair-btn { background: #4A90D9; color: #fff; font-size: 26rpx; padding: 0 30rpx; height: 60rpx; line-height: 60rpx; border-radius: 30rpx; border: none; }
+.repair-btn::after { border: none; }
+.empty-state { text-align: center; padding: 100rpx 0; color: #999; font-size: 28rpx; }

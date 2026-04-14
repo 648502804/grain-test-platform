@@ -1,0 +1,8 @@
+<view class="container">
+  <view class="detail-card">
+    <text class="detail-title">{{message.title}}</text>
+    <text class="detail-time">{{message.publishedAt}}</text>
+    <image wx:if="{{message.coverImage}}" src="{{message.coverImage}}" class="detail-cover" mode="widthFix" />
+    <rich-text nodes="{{message.content}}" class="detail-content"></rich-text>
+  </view>
+</view>

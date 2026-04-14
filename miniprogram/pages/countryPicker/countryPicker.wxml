@@ -1,0 +1,7 @@
+<view class="container">
+  <view class="letter-list">
+    <view class="country-item" wx:for="{{countries}}" wx:key="name" bindtap="selectCountry" data-item="{{item}}">
+      <text>{{item.name}}</text>
+    </view>
+  </view>
+</view>
